@@ -1,0 +1,8 @@
+node_modules/
+dist/
+*.log
+
+# Secrets — never commit real tokens
+.env
+.env.local
+.env.*.local
